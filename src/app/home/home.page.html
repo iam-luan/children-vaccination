@@ -1,20 +1,113 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
+    <ion-title>Vacina Kids</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  <div class="welcome">
+    <h1>👨‍👩‍👧‍👦 Saúde Infantil</h1>
+
+    <p>
+      Plataforma para acompanhamento da vacinação infantil.
+    </p>
   </div>
+
+  <div class="dashboard">
+
+    <ion-card>
+      <ion-card-content>
+        <h2>👶</h2>
+        <h1>2</h1>
+        <p>Crianças</p>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card>
+      <ion-card-content>
+        <h2>💉</h2>
+        <h1>18</h1>
+        <p>Aplicadas</p>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card>
+      <ion-card-content>
+        <h2>⚠️</h2>
+        <h1>1</h1>
+        <p>Pendente</p>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card>
+      <ion-card-content>
+        <h2>📢</h2>
+        <h1>1</h1>
+        <p>Campanha</p>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+
+  <ion-card class="child-card">
+
+    <ion-card-content>
+
+      <h2>👦 Lucas</h2>
+
+      <p>4 anos</p>
+
+      <p>8 de 10 vacinas concluídas</p>
+
+      <div class="progress">
+        <div class="progress-fill"></div>
+      </div>
+
+      <p class="warning">
+        ⚠ Vacina Tríplice Viral atrasada
+      </p>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-card class="child-card">
+
+    <ion-card-content>
+
+      <h2>👧 Sofia</h2>
+
+      <p>1 ano</p>
+
+      <p>10 de 10 vacinas concluídas</p>
+
+      <div class="progress full">
+        <div class="progress-fill"></div>
+      </div>
+
+      <p class="success">
+        ✅ Calendário vacinal em dia
+      </p>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-card class="campaign-card">
+
+    <ion-card-content>
+
+      <h2>📢 Campanha Ativa</h2>
+
+      <h3>Influenza Infantil</h3>
+
+      <p>
+        Crianças entre 6 meses e 5 anos.
+      </p>
+
+    </ion-card-content>
+
+  </ion-card>
+
 </ion-content>

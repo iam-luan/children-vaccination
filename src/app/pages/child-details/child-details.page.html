@@ -1,0 +1,81 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Histórico Vacinal</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-card>
+
+    <ion-card-header>
+
+      <ion-card-title>
+        👦 {{ child.name }}
+      </ion-card-title>
+
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <p>{{ child.age }} anos</p>
+
+      <p>Progresso Vacinal</p>
+
+      <ion-progress-bar
+        [value]="child.progress">
+      </ion-progress-bar>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-card>
+
+    <ion-card-header>
+      <ion-card-title>
+        Histórico
+      </ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <div
+        class="vaccine-item"
+        *ngFor="let vaccine of vaccines">
+
+        <span>
+          {{ vaccine.name }}
+        </span>
+
+        <ion-badge
+          color="success"
+          *ngIf="vaccine.status === 'Aplicada'">
+
+          Aplicada
+
+        </ion-badge>
+
+        <ion-badge
+          color="warning"
+          *ngIf="vaccine.status === 'Pendente'">
+
+          Pendente
+
+        </ion-badge>
+
+        <ion-badge
+          color="danger"
+          *ngIf="vaccine.status === 'Atrasada'">
+
+          Atrasada
+
+        </ion-badge>
+
+      </div>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>

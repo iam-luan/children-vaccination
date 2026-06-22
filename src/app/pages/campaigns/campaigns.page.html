@@ -1,0 +1,39 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Campanhas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-card *ngFor="let campaign of campaigns">
+
+    <ion-card-header>
+
+      <ion-card-title>
+        📢 {{ campaign.name }}
+      </ion-card-title>
+
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <p>
+        <strong>Público:</strong>
+        {{ campaign.audience }}
+      </p>
+
+      <p>
+        <strong>Período:</strong>
+        {{ campaign.period }}
+      </p>
+
+      <ion-badge color="success">
+        Ativa
+      </ion-badge>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>

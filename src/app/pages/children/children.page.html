@@ -1,0 +1,79 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>👨‍👩‍👧‍👦 Minha Família</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="page-title">
+    <h1>Crianças Cadastradas</h1>
+    <p>Acompanhe a vacinação individualmente</p>
+  </div>
+
+  <ion-card *ngFor="let child of children" class="child-card">
+
+    <ion-card-content>
+
+      <div class="child-header">
+
+        <div class="avatar">
+          {{ child.name === 'Lucas' ? '👦' : '👧' }}
+        </div>
+
+        <div>
+
+          <h2>{{ child.name }}</h2>
+
+          <p>{{ child.age }} anos</p>
+
+        </div>
+
+      </div>
+
+      <div class="stats">
+
+        <p>
+          💉 {{ child.completed }}/{{ child.total }}
+          vacinas aplicadas
+        </p>
+
+      </div>
+
+      <ion-progress-bar
+        [value]="child.completed / child.total">
+      </ion-progress-bar>
+
+      <div class="status">
+
+        <span
+          class="status-success"
+          *ngIf="child.status === 'Em dia'">
+
+          ✅ Em dia
+
+        </span>
+
+        <span
+          class="status-warning"
+          *ngIf="child.status === 'Pendente'">
+
+          ⚠ Possui pendências
+
+        </span>
+
+      </div>
+
+      <ion-button
+        expand="block"
+        routerLink="/child-details">
+
+        Ver Histórico Vacinal
+
+      </ion-button>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>

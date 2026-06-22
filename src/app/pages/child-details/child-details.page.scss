@@ -1,0 +1,16 @@
+ion-toolbar {
+    --background: #ABC270;
+    --color: white;
+  }
+  
+  ion-card {
+    margin: 16px;
+    border-radius: 16px;
+  }
+  
+  .vaccine-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }

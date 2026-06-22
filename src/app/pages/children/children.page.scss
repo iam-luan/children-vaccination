@@ -1,0 +1,61 @@
+ion-toolbar {
+    --background: #ABC270;
+    --color: white;
+  }
+  
+  .page-title {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .page-title h1 {
+    color: #473C33;
+    margin-bottom: 8px;
+  }
+  
+  .page-title p {
+    color: #666;
+  }
+  
+  .child-card {
+    margin: 16px;
+    border-radius: 18px;
+  }
+  
+  .child-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .avatar {
+    font-size: 42px;
+  }
+  
+  .stats {
+    margin-bottom: 10px;
+  }
+  
+  .status {
+    margin-top: 14px;
+    margin-bottom: 14px;
+  }
+  
+  .status-success {
+    color: green;
+    font-weight: bold;
+  }
+  
+  .status-warning {
+    color: #FDA769;
+    font-weight: bold;
+  }
+  
+  ion-progress-bar {
+    height: 10px;
+  }
+  
+  ion-button {
+    --background: #ABC270;
+  }
